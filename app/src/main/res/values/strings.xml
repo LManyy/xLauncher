@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XLauncher 文件夹</string>
+    <string name="widget_name">自由文件夹</string>
+    <string name="widget_description">固定图标尺寸、自由缩放高度与间距的透明文件夹小部件</string>
+    <string name="transparent_widget_name">透明空白占位</string>
+    <string name="transparent_widget_description">完全透明且可自由调节大小，适合与文件夹小部件叠放切换显示与隐藏</string>
+    <string name="widget_empty_hint">点击配置应用</string>
+    <string name="main_subtitle">长按桌面添加「自由文件夹」小部件，支持自由缩放尺寸；也可在三星桌面叠放多个单行小部件实现横向滑动。</string>
+    <string name="main_empty_widgets">桌面上暂未添加「自由文件夹」小部件。\n添加后可在此列表或长按桌面小部件直接编辑。</string>
+    <string name="save_and_apply">保存并应用</string>
+    <string name="search_apps_hint">搜索应用名称…</string>
+</resources>

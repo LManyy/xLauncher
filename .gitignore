@@ -1,0 +1,18 @@
+# Build & Gradle caches
+.cache/
+.tmp/
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# IDE & local config
+.idea/
+*.iml
+local.properties
+
+# Artifacts & OS files
+dist/*.apk
+dist/*.aab
+.DS_Store
+Thumbs.db
